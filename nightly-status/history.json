@@ -1,24 +1,38 @@
 {
-  "last_updated": "2026-12-09T18:10:18.334311+00:00",
+  "last_updated": "2026-12-10T07:14:07.369034+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
-      "runs_with_data": 4,
-      "total_workflow_runs": 20,
-      "total_success": 20,
+      "runs_with_data": 3,
+      "total_workflow_runs": 15,
+      "total_success": 15,
       "total_failure": 0,
       "success_rate": 100.0
     },
     "last_30_days": {
       "days": 30,
-      "runs_with_data": 23,
-      "total_workflow_runs": 115,
-      "total_success": 115,
+      "runs_with_data": 22,
+      "total_workflow_runs": 110,
+      "total_success": 110,
       "total_failure": 0,
       "success_rate": 100.0
     }
   },
   "history": [
+    {
+      "date": "2026-12-10",
+      "orchestrator_ran": false,
+      "orchestrator_status": "not_run",
+      "orchestrator_url": null,
+      "workflows": {},
+      "summary": {
+        "total": 0,
+        "success": 0,
+        "failure": 0,
+        "skipped": 0,
+        "success_rate": null
+      }
+    },
     {
       "date": "2026-12-09",
       "orchestrator_ran": false,
