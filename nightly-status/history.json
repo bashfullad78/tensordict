@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T19:51:15.743723+00:00",
+  "last_updated": "2026-12-11T08:43:31.690211+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
@@ -11,14 +11,28 @@
     },
     "last_30_days": {
       "days": 30,
-      "runs_with_data": 22,
-      "total_workflow_runs": 110,
-      "total_success": 110,
+      "runs_with_data": 21,
+      "total_workflow_runs": 105,
+      "total_success": 105,
       "total_failure": 0,
       "success_rate": 100.0
     }
   },
   "history": [
+    {
+      "date": "2026-12-11",
+      "orchestrator_ran": false,
+      "orchestrator_status": "not_run",
+      "orchestrator_url": null,
+      "workflows": {},
+      "summary": {
+        "total": 0,
+        "success": 0,
+        "failure": 0,
+        "skipped": 0,
+        "success_rate": null
+      }
+    },
     {
       "date": "2026-12-10",
       "orchestrator_ran": false,
